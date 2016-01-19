@@ -1,6 +1,8 @@
 
 **Bienvenidos al sistema QUIPUS**
 
+![Quipus](http://www.fotomagix.net/wp-content/uploads/2010/10/quipuslogo_03.jpg)
+
 El sistema Quipus es un servicio web disponible para cualquier tipo de persona natural, que permite el registro, control, circulación y organización de las facturas digitales y/o físicos. 
 
 
